@@ -1,0 +1,17 @@
+{
+  "name": "sec-incident-containment-forensics",
+  "displayName": "Security Incident Containment, Evidence Preservation, and Triage (Cô lập sự cố bảo mật, bảo toàn chứng cứ và điều tra số)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-incident-containment-forensics",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Security Incident Containment, Evidence Preservation, and Triage | Cô lập sự cố bảo mật, bảo toàn chứng cứ và điều tra số - Hướng dẫn đội ngũ kỹ thuật và bảo mật phân loại nhanh sự cố",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-incident-containment-forensics (Cô lập sự cố bảo mật, bảo toàn chứng cứ và điều tra số) to my current task",
+    "Validate inputs and checklist for sec-incident-containment-forensics"
+  ]
+}
